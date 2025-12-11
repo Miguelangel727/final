@@ -1,0 +1,7 @@
+id|nombre|categoria|anio|creador|calificacion
+1|PikaMon|Eléctrico|1996|Satoshi|9.0
+2|AquaDrake|Agua|2001|Marina|8.5
+3|TerraGolem|Tierra|1999|Gaia|8.8
+4|NeoFlame|Fuego|2005|Ignis|9.2
+5|WindSprite|Aire|2010|Zeph|7.9
+6|Raul|Agua|2006|Miguel|8
